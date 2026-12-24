@@ -69,25 +69,6 @@
   "sources": {
     "gutenberg": {
       "enabled": true
-    },
-    "archiveOrg": {
-      "enabled": false,
-      "publicDomainOnly": true
-    },
-    "libg": {
-      "enabled": false
-    },
-    "anna": {
-      "enabled": false
-    },
-    "room": {
-      "enabled": false
-    },
-    "libcats": {
-      "enabled": false
-    },
-    "ipfs": {
-      "enabled": false
     }
   }
 }
