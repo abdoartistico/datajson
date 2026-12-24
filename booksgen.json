@@ -34,7 +34,7 @@
     "title": "New Version Available",
     "message": "Please download the latest version to continue.",
     "button_text": "UPDATE NOW",
-    "app_store_url": "https://apps.apple.com/app/id0000000000",
+    "app_store_url": "https://apps.apple.com/app/id6810459186",
     "min_version": "0.1.0"
   },
   "review": {
@@ -45,7 +45,7 @@
     "initial_delay_sec": 8,
     "title": "Enjoying LibG?",
     "message": "How would you rate your experience?",
-    "app_store_id": ""
+    "app_store_id": "6810459186"
   },
   "telegram": {
     "enabled": false,
