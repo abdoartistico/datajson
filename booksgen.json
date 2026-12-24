@@ -75,7 +75,7 @@
       "publicDomainOnly": true
     },
     "libg": {
-      "enabled": true
+      "enabled": false
     },
     "anna": {
       "enabled": false
